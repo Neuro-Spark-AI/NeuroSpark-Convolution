@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neurospark-convolution-kernels"
+version = "0.1.0rc1"
+description = "Standalone convolution and projection kernels for AMD, NVIDIA and TPU"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+tpu = ["jax>=0.9"]
+
+[tool.setuptools.packages.find]
+include = ["neurospark_kernels*"]
